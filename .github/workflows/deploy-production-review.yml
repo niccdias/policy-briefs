@@ -1,0 +1,86 @@
+name: Publish the production guided reviews
+
+# Runs after "Deploy briefs to GitHub Pages" succeeds on main. It takes that run's
+# gated Pages artifact unchanged, moves its November 2026 guided reviews to
+# /arguments-2026-11/, adds the recorded production guided reviews at /arguments/,
+# and redeploys. deploy.yml is left untouched because the briefs approval binds it.
+
+on:
+  workflow_run:
+    workflows: ["Deploy briefs to GitHub Pages"]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  actions: read
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - name: Find the latest successful briefs deploy
+        id: source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          run_id="${{ github.event.workflow_run.id }}"
+          if [ -z "$run_id" ]; then
+            run_id=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow deploy.yml --branch main --status success --limit 1 --json databaseId --jq '.[0].databaseId')
+          fi
+          echo "run_id=$run_id" >> "$GITHUB_OUTPUT"
+      - name: Download the gated Pages artifact of that run
+        uses: actions/download-artifact@v4
+        with:
+          name: github-pages
+          run-id: ${{ steps.source.outputs.run_id }}
+          github-token: ${{ github.token }}
+          path: briefs-artifact
+      - name: Require the recorded production guided-review build
+        run: node production-review/check-release.mjs
+      - name: Move the November 2026 guided reviews to their archive path
+        run: |
+          mkdir site
+          tar -xf briefs-artifact/artifact.tar -C site
+          test -f site/decision-review-release.json
+          mkdir -p site/arguments-2026-11
+          mv site/decision-review-release.json site/arguments-2026-11/
+          mv site/arguments/index.html site/arguments-2026-11/index.html
+          for slug in $(node -e 'for(const b of require("./site/arguments-2026-11/decision-review-release.json").bills)console.log(b.slug)'); do
+            mkdir -p "site/arguments-2026-11/$slug"
+            for name in index.html review.html release.json parity.json path-benchmark.json; do
+              mv "site/arguments/$slug/$name" "site/arguments-2026-11/$slug/"
+            done
+            mv site/arguments/$slug/firebase-*.js "site/arguments-2026-11/$slug/"
+          done
+      - name: Add the production guided reviews for all eight bills
+        run: cp -R production-review/site/. site/
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

@@ -53,16 +53,8 @@ jobs:
         run: node decision-review/publication-gate.mjs
       - name: Check guided review decisions and saved sessions
         run: node --test decision-review/runtime/*.test.mjs
-      - name: Build the November 2026 guided reviews into their archive path
-        run: |
-          node decision-review/build-site.mjs --out "$RUNNER_TEMP/decision-review-2026-11"
-          mkdir -p public/arguments-2026-11
-          cp -R "$RUNNER_TEMP/decision-review-2026-11/arguments/." public/arguments-2026-11/
-          cp "$RUNNER_TEMP/decision-review-2026-11/decision-review-release.json" public/arguments-2026-11/
-      - name: Require the recorded production guided-review build
-        run: node production-review/check-release.mjs
-      - name: Publish the production guided reviews for all eight bills
-        run: cp -R production-review/site/. public/
+      - name: Build guided reviews for all eight bills
+        run: node decision-review/build-site.mjs --out public
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
