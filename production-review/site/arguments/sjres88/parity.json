@@ -1,0 +1,1666 @@
+{
+  "schema_version": 1,
+  "release": {
+    "review_id": "policy-stake-briefs-production-20261118",
+    "bill_id": "119_S_J_Res_88",
+    "source_sha256": "7128c688a71b308b646dafa43986682d092460c372ddbfd34c6b57f7e1adfc44",
+    "content_id": "content-d82aaf3e5597d5e8813f8be430edcf2750105b4203008d06f2fbf2f131376986",
+    "mapping_id": "mapping-d761c7b25e2af338b609b7079733bf0fe540a63b768183a6d051cb0f0cf3c663",
+    "procedure_id": "procedure-72b139688236bec41dbf8e3308c8494decac6d2d0624b158ca1284b218c5767f",
+    "rendered_id": "rendered-43d2f8f94f2bb08c105c827cd526fc34f035ada907c4024e92c1276b6e76436c"
+  },
+  "semantic_coverage_sha256": "a3613a406280c7ee027ed9db87f380174157201bfddf54240e10f730b64c721f",
+  "coverage": {
+    "nodes": [
+      "M001",
+      "M013",
+      "M024",
+      "M026",
+      "M030",
+      "M031",
+      "M033",
+      "M035",
+      "M039",
+      "M055",
+      "M068",
+      "M070",
+      "M074",
+      "M077",
+      "M084",
+      "M117",
+      "M118",
+      "M124",
+      "M135",
+      "M140",
+      "M167",
+      "M168",
+      "M173",
+      "M176",
+      "M231",
+      "M239",
+      "M240",
+      "M248",
+      "M013.SES.oppose",
+      "M024.SES.oppose",
+      "M026.UNC.oppose",
+      "M030.SES.oppose",
+      "M031.SES.oppose",
+      "M033.SES.oppose",
+      "M035.SES.oppose",
+      "M039.SES.oppose",
+      "M055.UNC.support",
+      "M070.UNC.support",
+      "M074.SES.support",
+      "M084.UNC.support",
+      "M118.SEP.support",
+      "M118.UNC.support",
+      "M124.UNC.support",
+      "M135.SEP.support",
+      "M135.UNC.support",
+      "M140.SEP.support",
+      "M168.UNN.support",
+      "M173.SEP.support",
+      "M173.SES.support",
+      "M176.UNN.oppose",
+      "M231.UNC.support",
+      "M239.UNC.support",
+      "M240.UNC.support",
+      "M248.UNC.support"
+    ],
+    "blocks": {
+      "B-M001-explanation": [
+        "M001"
+      ],
+      "B-M001-evidence": [
+        "M001"
+      ],
+      "B-M001-challenge": [
+        "M001"
+      ],
+      "B-M001-qualification": [
+        "M001"
+      ],
+      "B-M013-explanation": [
+        "M013"
+      ],
+      "B-M013-evidence": [
+        "M013"
+      ],
+      "B-M013-challenge": [
+        "M013"
+      ],
+      "B-M013-qualification": [
+        "M013"
+      ],
+      "B-M024-explanation": [
+        "M024"
+      ],
+      "B-M024-evidence": [
+        "M024"
+      ],
+      "B-M024-challenge": [
+        "M024"
+      ],
+      "B-M024-qualification": [
+        "M024"
+      ],
+      "B-M026-explanation": [
+        "M026"
+      ],
+      "B-M026-evidence": [
+        "M026"
+      ],
+      "B-M026-challenge": [
+        "M026"
+      ],
+      "B-M026-qualification": [
+        "M026"
+      ],
+      "B-M030-explanation": [
+        "M030"
+      ],
+      "B-M030-evidence": [
+        "M030"
+      ],
+      "B-M030-challenge": [
+        "M030"
+      ],
+      "B-M030-qualification": [
+        "M030"
+      ],
+      "B-M031-evidence": [
+        "M031"
+      ],
+      "B-M031-challenge": [
+        "M031"
+      ],
+      "B-M031-qualification": [
+        "M031"
+      ],
+      "B-M033-explanation": [
+        "M033"
+      ],
+      "B-M033-evidence": [
+        "M033"
+      ],
+      "B-M033-challenge": [
+        "M033"
+      ],
+      "B-M033-qualification": [
+        "M033"
+      ],
+      "B-M035-evidence": [
+        "M035"
+      ],
+      "B-M035-challenge": [
+        "M035"
+      ],
+      "B-M035-qualification": [
+        "M035"
+      ],
+      "B-M039-explanation": [
+        "M039"
+      ],
+      "B-M039-evidence": [
+        "M039"
+      ],
+      "B-M039-challenge": [
+        "M039"
+      ],
+      "B-M039-qualification": [
+        "M039"
+      ],
+      "B-M055-evidence": [
+        "M055"
+      ],
+      "B-M055-challenge": [
+        "M055"
+      ],
+      "B-M055-qualification": [
+        "M055"
+      ],
+      "B-M068-evidence": [
+        "M068"
+      ],
+      "B-M068-challenge": [
+        "M068"
+      ],
+      "B-M068-qualification": [
+        "M068"
+      ],
+      "B-M070-evidence": [
+        "M070"
+      ],
+      "B-M070-challenge": [
+        "M070"
+      ],
+      "B-M070-qualification": [
+        "M070"
+      ],
+      "B-M074-explanation": [
+        "M074"
+      ],
+      "B-M074-evidence": [
+        "M074"
+      ],
+      "B-M074-challenge": [
+        "M074"
+      ],
+      "B-M074-qualification": [
+        "M074"
+      ],
+      "B-M077-evidence": [
+        "M077"
+      ],
+      "B-M077-challenge": [
+        "M077"
+      ],
+      "B-M077-qualification": [
+        "M077"
+      ],
+      "B-M084-evidence": [
+        "M084"
+      ],
+      "B-M084-challenge": [
+        "M084"
+      ],
+      "B-M084-qualification": [
+        "M084"
+      ],
+      "B-M117-evidence": [
+        "M117"
+      ],
+      "B-M117-challenge": [
+        "M117"
+      ],
+      "B-M117-qualification": [
+        "M117"
+      ],
+      "B-M118-evidence": [
+        "M118"
+      ],
+      "B-M118-challenge": [
+        "M118"
+      ],
+      "B-M118-qualification": [
+        "M118"
+      ],
+      "B-M124-explanation": [
+        "M124"
+      ],
+      "B-M124-evidence": [
+        "M124"
+      ],
+      "B-M124-challenge": [
+        "M124"
+      ],
+      "B-M124-qualification": [
+        "M124"
+      ],
+      "B-M135-evidence": [
+        "M135"
+      ],
+      "B-M135-challenge": [
+        "M135"
+      ],
+      "B-M135-qualification": [
+        "M135"
+      ],
+      "B-M140-evidence": [
+        "M140"
+      ],
+      "B-M140-challenge": [
+        "M140"
+      ],
+      "B-M140-qualification": [
+        "M140"
+      ],
+      "B-M167-evidence": [
+        "M167"
+      ],
+      "B-M167-challenge": [
+        "M167"
+      ],
+      "B-M167-qualification": [
+        "M167"
+      ],
+      "B-M168-evidence": [
+        "M168"
+      ],
+      "B-M168-challenge": [
+        "M168"
+      ],
+      "B-M168-qualification": [
+        "M168"
+      ],
+      "B-M173-evidence": [
+        "M173"
+      ],
+      "B-M173-challenge": [
+        "M173"
+      ],
+      "B-M173-qualification": [
+        "M173"
+      ],
+      "B-M176-evidence": [
+        "M176"
+      ],
+      "B-M176-challenge": [
+        "M176"
+      ],
+      "B-M176-qualification": [
+        "M176"
+      ],
+      "B-M231-explanation": [
+        "M231"
+      ],
+      "B-M231-evidence": [
+        "M231"
+      ],
+      "B-M231-challenge": [
+        "M231"
+      ],
+      "B-M231-qualification": [
+        "M231"
+      ],
+      "B-M239-explanation": [
+        "M239"
+      ],
+      "B-M239-evidence": [
+        "M239"
+      ],
+      "B-M239-challenge": [
+        "M239"
+      ],
+      "B-M239-qualification": [
+        "M239"
+      ],
+      "B-M240-explanation": [
+        "M240"
+      ],
+      "B-M240-evidence": [
+        "M240"
+      ],
+      "B-M240-challenge": [
+        "M240"
+      ],
+      "B-M240-qualification": [
+        "M240"
+      ],
+      "B-M248-explanation": [
+        "M248"
+      ],
+      "B-M248-evidence": [
+        "M248"
+      ],
+      "B-M248-challenge": [
+        "M248"
+      ],
+      "B-M248-qualification": [
+        "M248"
+      ]
+    },
+    "contexts": {
+      "P01": [
+        "M001",
+        "M013",
+        "M024",
+        "M026",
+        "M030",
+        "M031",
+        "M033",
+        "M035",
+        "M039",
+        "M055",
+        "M068",
+        "M070",
+        "M074",
+        "M077",
+        "M084",
+        "M117",
+        "M118",
+        "M124",
+        "M135",
+        "M140",
+        "M167",
+        "M168",
+        "M173",
+        "M176",
+        "M231",
+        "M239",
+        "M240",
+        "M248"
+      ]
+    },
+    "documents": [
+      "web_122__frozen",
+      "bill_text__frozen",
+      "web_104__docling",
+      "web_217__frozen",
+      "crs_summary__docling",
+      "press_03__docling",
+      "exa_supporting_03__docling",
+      "web_217__docling",
+      "law_order_1__frozen",
+      "web_161__docling",
+      "web_051__docling",
+      "sap_01__docling",
+      "law_order_1__docling",
+      "web_116__docling",
+      "exp_b683b5cb5ad6e991__docling",
+      "web_176__docling",
+      "web_185__docling",
+      "web_221__docling",
+      "web_212__docling",
+      "web_216__docling",
+      "web_214__docling",
+      "web_035__docling",
+      "web_043__docling",
+      "web_094__docling",
+      "exp_67d339186a0cf099__docling",
+      "web_027__docling",
+      "web_207__docling",
+      "web_121__docling",
+      "web_175__frozen",
+      "web_143__frozen",
+      "web_126__docling",
+      "insert_floor_01_016_01__frozen",
+      "web_049__docling",
+      "web_028__docling",
+      "web_044__docling",
+      "exp_72212479cb091d93__docling",
+      "web_061__docling",
+      "web_171__docling",
+      "web_008__docling",
+      "web_107__docling",
+      "web_089__docling",
+      "web_006__docling",
+      "web_010__docling",
+      "web_123__docling",
+      "web_019__frozen",
+      "web_005__docling",
+      "web_118__docling",
+      "web_019__docling",
+      "web_131__docling",
+      "web_165__docling",
+      "web_115__docling",
+      "web_145__frozen",
+      "web_062__docling",
+      "web_200__docling",
+      "web_224__docling",
+      "web_230__docling",
+      "web_065__docling",
+      "web_162__docling",
+      "web_057__docling",
+      "web_192__docling",
+      "web_147__docling",
+      "web_191__docling",
+      "web_190__docling",
+      "web_099__docling",
+      "web_178__docling",
+      "bill_text__docling"
+    ]
+  },
+  "question_panels": [
+    {
+      "id": "M001",
+      "decision_ids": [
+        "M001"
+      ],
+      "required_block_ids": [
+        "B-M001-explanation",
+        "B-M001-evidence",
+        "B-M001-challenge",
+        "B-M001-qualification"
+      ],
+      "context_ids": [
+        "P01"
+      ]
+    },
+    {
+      "id": "M013",
+      "decision_ids": [
+        "M013"
+      ],
+      "required_block_ids": [
+        "B-M013-explanation",
+        "B-M013-evidence",
+        "B-M013-challenge",
+        "B-M013-qualification"
+      ],
+      "context_ids": [
+        "P01"
+      ]
+    },
+    {
+      "id": "M024",
+      "decision_ids": [
+        "M024"
+      ],
+      "required_block_ids": [
+        "B-M024-explanation",
+        "B-M024-evidence",
+        "B-M024-challenge",
+        "B-M024-qualification"
+      ],
+      "context_ids": [
+        "P01"
+      ]
+    },
+    {
+      "id": "M026",
+      "decision_ids": [
+        "M026"
+      ],
+      "required_block_ids": [
+        "B-M026-explanation",
+        "B-M026-evidence",
+        "B-M026-challenge",
+        "B-M026-qualification"
+      ],
+      "context_ids": [
+        "P01"
+      ]
+    },
+    {
+      "id": "M030",
+      "decision_ids": [
+        "M030"
+      ],
+      "required_block_ids": [
+        "B-M030-explanation",
+        "B-M030-evidence",
+        "B-M030-challenge",
+        "B-M030-qualification"
+      ],
+      "context_ids": [
+        "P01"
+      ]
+    },
+    {
+      "id": "M031",
+      "decision_ids": [
+        "M031"
+      ],
+      "required_block_ids": [
+        "B-M031-evidence",
+        "B-M031-challenge",
+        "B-M031-qualification"
+      ],
+      "context_ids": [
+        "P01"
+      ]
+    },
+    {
+      "id": "M033",
+      "decision_ids": [
+        "M033"
+      ],
+      "required_block_ids": [
+        "B-M033-explanation",
+        "B-M033-evidence",
+        "B-M033-challenge",
+        "B-M033-qualification"
+      ],
+      "context_ids": [
+        "P01"
+      ]
+    },
+    {
+      "id": "M035",
+      "decision_ids": [
+        "M035"
+      ],
+      "required_block_ids": [
+        "B-M035-evidence",
+        "B-M035-challenge",
+        "B-M035-qualification"
+      ],
+      "context_ids": [
+        "P01"
+      ]
+    },
+    {
+      "id": "M039",
+      "decision_ids": [
+        "M039"
+      ],
+      "required_block_ids": [
+        "B-M039-explanation",
+        "B-M039-evidence",
+        "B-M039-challenge",
+        "B-M039-qualification"
+      ],
+      "context_ids": [
+        "P01"
+      ]
+    },
+    {
+      "id": "M055",
+      "decision_ids": [
+        "M055"
+      ],
+      "required_block_ids": [
+        "B-M055-evidence",
+        "B-M055-challenge",
+        "B-M055-qualification"
+      ],
+      "context_ids": [
+        "P01"
+      ]
+    },
+    {
+      "id": "M068",
+      "decision_ids": [
+        "M068"
+      ],
+      "required_block_ids": [
+        "B-M068-evidence",
+        "B-M068-challenge",
+        "B-M068-qualification"
+      ],
+      "context_ids": [
+        "P01"
+      ]
+    },
+    {
+      "id": "M070",
+      "decision_ids": [
+        "M070"
+      ],
+      "required_block_ids": [
+        "B-M070-evidence",
+        "B-M070-challenge",
+        "B-M070-qualification"
+      ],
+      "context_ids": [
+        "P01"
+      ]
+    },
+    {
+      "id": "M074",
+      "decision_ids": [
+        "M074"
+      ],
+      "required_block_ids": [
+        "B-M074-explanation",
+        "B-M074-evidence",
+        "B-M074-challenge",
+        "B-M074-qualification"
+      ],
+      "context_ids": [
+        "P01"
+      ]
+    },
+    {
+      "id": "M077",
+      "decision_ids": [
+        "M077"
+      ],
+      "required_block_ids": [
+        "B-M077-evidence",
+        "B-M077-challenge",
+        "B-M077-qualification"
+      ],
+      "context_ids": [
+        "P01"
+      ]
+    },
+    {
+      "id": "M084",
+      "decision_ids": [
+        "M084"
+      ],
+      "required_block_ids": [
+        "B-M084-evidence",
+        "B-M084-challenge",
+        "B-M084-qualification"
+      ],
+      "context_ids": [
+        "P01"
+      ]
+    },
+    {
+      "id": "M117",
+      "decision_ids": [
+        "M117"
+      ],
+      "required_block_ids": [
+        "B-M117-evidence",
+        "B-M117-challenge",
+        "B-M117-qualification"
+      ],
+      "context_ids": [
+        "P01"
+      ]
+    },
+    {
+      "id": "M118",
+      "decision_ids": [
+        "M118"
+      ],
+      "required_block_ids": [
+        "B-M118-evidence",
+        "B-M118-challenge",
+        "B-M118-qualification"
+      ],
+      "context_ids": [
+        "P01"
+      ]
+    },
+    {
+      "id": "M124",
+      "decision_ids": [
+        "M124"
+      ],
+      "required_block_ids": [
+        "B-M124-explanation",
+        "B-M124-evidence",
+        "B-M124-challenge",
+        "B-M124-qualification"
+      ],
+      "context_ids": [
+        "P01"
+      ]
+    },
+    {
+      "id": "M135",
+      "decision_ids": [
+        "M135"
+      ],
+      "required_block_ids": [
+        "B-M135-evidence",
+        "B-M135-challenge",
+        "B-M135-qualification"
+      ],
+      "context_ids": [
+        "P01"
+      ]
+    },
+    {
+      "id": "M140",
+      "decision_ids": [
+        "M140"
+      ],
+      "required_block_ids": [
+        "B-M140-evidence",
+        "B-M140-challenge",
+        "B-M140-qualification"
+      ],
+      "context_ids": [
+        "P01"
+      ]
+    },
+    {
+      "id": "M167",
+      "decision_ids": [
+        "M167"
+      ],
+      "required_block_ids": [
+        "B-M167-evidence",
+        "B-M167-challenge",
+        "B-M167-qualification"
+      ],
+      "context_ids": [
+        "P01"
+      ]
+    },
+    {
+      "id": "M168",
+      "decision_ids": [
+        "M168"
+      ],
+      "required_block_ids": [
+        "B-M168-evidence",
+        "B-M168-challenge",
+        "B-M168-qualification"
+      ],
+      "context_ids": [
+        "P01"
+      ]
+    },
+    {
+      "id": "M173",
+      "decision_ids": [
+        "M173"
+      ],
+      "required_block_ids": [
+        "B-M173-evidence",
+        "B-M173-challenge",
+        "B-M173-qualification"
+      ],
+      "context_ids": [
+        "P01"
+      ]
+    },
+    {
+      "id": "M176",
+      "decision_ids": [
+        "M176"
+      ],
+      "required_block_ids": [
+        "B-M176-evidence",
+        "B-M176-challenge",
+        "B-M176-qualification"
+      ],
+      "context_ids": [
+        "P01"
+      ]
+    },
+    {
+      "id": "M231",
+      "decision_ids": [
+        "M231"
+      ],
+      "required_block_ids": [
+        "B-M231-explanation",
+        "B-M231-evidence",
+        "B-M231-challenge",
+        "B-M231-qualification"
+      ],
+      "context_ids": [
+        "P01"
+      ]
+    },
+    {
+      "id": "M239",
+      "decision_ids": [
+        "M239"
+      ],
+      "required_block_ids": [
+        "B-M239-explanation",
+        "B-M239-evidence",
+        "B-M239-challenge",
+        "B-M239-qualification"
+      ],
+      "context_ids": [
+        "P01"
+      ]
+    },
+    {
+      "id": "M240",
+      "decision_ids": [
+        "M240"
+      ],
+      "required_block_ids": [
+        "B-M240-explanation",
+        "B-M240-evidence",
+        "B-M240-challenge",
+        "B-M240-qualification"
+      ],
+      "context_ids": [
+        "P01"
+      ]
+    },
+    {
+      "id": "M248",
+      "decision_ids": [
+        "M248"
+      ],
+      "required_block_ids": [
+        "B-M248-explanation",
+        "B-M248-evidence",
+        "B-M248-challenge",
+        "B-M248-qualification"
+      ],
+      "context_ids": [
+        "P01"
+      ]
+    },
+    {
+      "id": "M013.SES.oppose",
+      "decision_ids": [
+        "M013.SES.oppose"
+      ],
+      "required_block_ids": [],
+      "context_ids": []
+    },
+    {
+      "id": "M024.SES.oppose",
+      "decision_ids": [
+        "M024.SES.oppose"
+      ],
+      "required_block_ids": [],
+      "context_ids": []
+    },
+    {
+      "id": "M026.UNC.oppose",
+      "decision_ids": [
+        "M026.UNC.oppose"
+      ],
+      "required_block_ids": [],
+      "context_ids": []
+    },
+    {
+      "id": "M030.SES.oppose",
+      "decision_ids": [
+        "M030.SES.oppose"
+      ],
+      "required_block_ids": [],
+      "context_ids": []
+    },
+    {
+      "id": "M031.SES.oppose",
+      "decision_ids": [
+        "M031.SES.oppose"
+      ],
+      "required_block_ids": [],
+      "context_ids": []
+    },
+    {
+      "id": "M033.SES.oppose",
+      "decision_ids": [
+        "M033.SES.oppose"
+      ],
+      "required_block_ids": [],
+      "context_ids": []
+    },
+    {
+      "id": "M035.SES.oppose",
+      "decision_ids": [
+        "M035.SES.oppose"
+      ],
+      "required_block_ids": [],
+      "context_ids": []
+    },
+    {
+      "id": "M039.SES.oppose",
+      "decision_ids": [
+        "M039.SES.oppose"
+      ],
+      "required_block_ids": [],
+      "context_ids": []
+    },
+    {
+      "id": "M055.UNC.support",
+      "decision_ids": [
+        "M055.UNC.support"
+      ],
+      "required_block_ids": [],
+      "context_ids": []
+    },
+    {
+      "id": "M070.UNC.support",
+      "decision_ids": [
+        "M070.UNC.support"
+      ],
+      "required_block_ids": [],
+      "context_ids": []
+    },
+    {
+      "id": "M074.SES.support",
+      "decision_ids": [
+        "M074.SES.support"
+      ],
+      "required_block_ids": [],
+      "context_ids": []
+    },
+    {
+      "id": "M084.UNC.support",
+      "decision_ids": [
+        "M084.UNC.support"
+      ],
+      "required_block_ids": [],
+      "context_ids": []
+    },
+    {
+      "id": "M118.SEP.support",
+      "decision_ids": [
+        "M118.SEP.support"
+      ],
+      "required_block_ids": [],
+      "context_ids": []
+    },
+    {
+      "id": "M118.UNC.support",
+      "decision_ids": [
+        "M118.UNC.support"
+      ],
+      "required_block_ids": [],
+      "context_ids": []
+    },
+    {
+      "id": "M124.UNC.support",
+      "decision_ids": [
+        "M124.UNC.support"
+      ],
+      "required_block_ids": [],
+      "context_ids": []
+    },
+    {
+      "id": "M135.SEP.support",
+      "decision_ids": [
+        "M135.SEP.support"
+      ],
+      "required_block_ids": [],
+      "context_ids": []
+    },
+    {
+      "id": "M135.UNC.support",
+      "decision_ids": [
+        "M135.UNC.support"
+      ],
+      "required_block_ids": [],
+      "context_ids": []
+    },
+    {
+      "id": "M140.SEP.support",
+      "decision_ids": [
+        "M140.SEP.support"
+      ],
+      "required_block_ids": [],
+      "context_ids": []
+    },
+    {
+      "id": "M168.UNN.support",
+      "decision_ids": [
+        "M168.UNN.support"
+      ],
+      "required_block_ids": [],
+      "context_ids": []
+    },
+    {
+      "id": "M173.SEP.support",
+      "decision_ids": [
+        "M173.SEP.support"
+      ],
+      "required_block_ids": [],
+      "context_ids": []
+    },
+    {
+      "id": "M173.SES.support",
+      "decision_ids": [
+        "M173.SES.support"
+      ],
+      "required_block_ids": [],
+      "context_ids": []
+    },
+    {
+      "id": "M176.UNN.oppose",
+      "decision_ids": [
+        "M176.UNN.oppose"
+      ],
+      "required_block_ids": [],
+      "context_ids": []
+    },
+    {
+      "id": "M231.UNC.support",
+      "decision_ids": [
+        "M231.UNC.support"
+      ],
+      "required_block_ids": [],
+      "context_ids": []
+    },
+    {
+      "id": "M239.UNC.support",
+      "decision_ids": [
+        "M239.UNC.support"
+      ],
+      "required_block_ids": [],
+      "context_ids": []
+    },
+    {
+      "id": "M240.UNC.support",
+      "decision_ids": [
+        "M240.UNC.support"
+      ],
+      "required_block_ids": [],
+      "context_ids": []
+    },
+    {
+      "id": "M248.UNC.support",
+      "decision_ids": [
+        "M248.UNC.support"
+      ],
+      "required_block_ids": [],
+      "context_ids": []
+    }
+  ],
+  "scenarios": {
+    "all_yes": {
+      "visited": [
+        "M001",
+        "M013",
+        "M013.SES.oppose",
+        "M239",
+        "M239.UNC.support",
+        "M068",
+        "M077",
+        "M117",
+        "M118",
+        "M118.SEP.support",
+        "M118.UNC.support",
+        "M135",
+        "M135.SEP.support",
+        "M135.UNC.support",
+        "M167",
+        "M173",
+        "M173.SEP.support",
+        "M173.SES.support",
+        "M024",
+        "M024.SES.oppose",
+        "M026",
+        "M026.UNC.oppose",
+        "M030",
+        "M030.SES.oppose",
+        "M031",
+        "M031.SES.oppose",
+        "M033",
+        "M033.SES.oppose",
+        "M035",
+        "M035.SES.oppose",
+        "M039",
+        "M039.SES.oppose",
+        "M055",
+        "M055.UNC.support",
+        "M070",
+        "M070.UNC.support",
+        "M074",
+        "M074.SES.support",
+        "M084",
+        "M084.UNC.support",
+        "M124",
+        "M124.UNC.support",
+        "M140",
+        "M140.SEP.support",
+        "M168",
+        "M168.UNN.support",
+        "M176",
+        "M176.UNN.oppose",
+        "M231",
+        "M231.UNC.support",
+        "M240",
+        "M240.UNC.support",
+        "M248",
+        "M248.UNC.support"
+      ],
+      "visited_count": 54,
+      "full_block_ids": [
+        "B-M001-explanation",
+        "B-M001-evidence",
+        "B-M001-challenge",
+        "B-M001-qualification",
+        "B-M013-explanation",
+        "B-M013-evidence",
+        "B-M013-challenge",
+        "B-M013-qualification",
+        "B-M239-explanation",
+        "B-M239-evidence",
+        "B-M239-challenge",
+        "B-M239-qualification",
+        "B-M068-evidence",
+        "B-M068-challenge",
+        "B-M068-qualification",
+        "B-M077-evidence",
+        "B-M077-challenge",
+        "B-M077-qualification",
+        "B-M117-evidence",
+        "B-M117-challenge",
+        "B-M117-qualification",
+        "B-M118-evidence",
+        "B-M118-challenge",
+        "B-M118-qualification",
+        "B-M135-evidence",
+        "B-M135-challenge",
+        "B-M135-qualification",
+        "B-M167-evidence",
+        "B-M167-challenge",
+        "B-M167-qualification",
+        "B-M173-evidence",
+        "B-M173-challenge",
+        "B-M173-qualification",
+        "B-M024-explanation",
+        "B-M024-evidence",
+        "B-M024-challenge",
+        "B-M024-qualification",
+        "B-M026-explanation",
+        "B-M026-evidence",
+        "B-M026-challenge",
+        "B-M026-qualification",
+        "B-M030-explanation",
+        "B-M030-evidence",
+        "B-M030-challenge",
+        "B-M030-qualification",
+        "B-M031-evidence",
+        "B-M031-challenge",
+        "B-M031-qualification",
+        "B-M033-explanation",
+        "B-M033-evidence",
+        "B-M033-challenge",
+        "B-M033-qualification",
+        "B-M035-evidence",
+        "B-M035-challenge",
+        "B-M035-qualification",
+        "B-M039-explanation",
+        "B-M039-evidence",
+        "B-M039-challenge",
+        "B-M039-qualification",
+        "B-M055-evidence",
+        "B-M055-challenge",
+        "B-M055-qualification",
+        "B-M070-evidence",
+        "B-M070-challenge",
+        "B-M070-qualification",
+        "B-M074-explanation",
+        "B-M074-evidence",
+        "B-M074-challenge",
+        "B-M074-qualification",
+        "B-M084-evidence",
+        "B-M084-challenge",
+        "B-M084-qualification",
+        "B-M124-explanation",
+        "B-M124-evidence",
+        "B-M124-challenge",
+        "B-M124-qualification",
+        "B-M140-evidence",
+        "B-M140-challenge",
+        "B-M140-qualification",
+        "B-M168-evidence",
+        "B-M168-challenge",
+        "B-M168-qualification",
+        "B-M176-evidence",
+        "B-M176-challenge",
+        "B-M176-qualification",
+        "B-M231-explanation",
+        "B-M231-evidence",
+        "B-M231-challenge",
+        "B-M231-qualification",
+        "B-M240-explanation",
+        "B-M240-evidence",
+        "B-M240-challenge",
+        "B-M240-qualification",
+        "B-M248-explanation",
+        "B-M248-evidence",
+        "B-M248-challenge",
+        "B-M248-qualification"
+      ],
+      "full_context_ids": [
+        "P01"
+      ],
+      "status_counts": {
+        "answered": 54,
+        "pruned": 0,
+        "waiting": 0,
+        "stale": 0,
+        "eligible": 0
+      },
+      "results": {
+        "UNN": {
+          "presence": "Both",
+          "strength": null,
+          "status": "comparison_required",
+          "unfinished": [],
+          "support_ids": [
+            "M168.UNN.support"
+          ],
+          "oppose_ids": [
+            "M176.UNN.oppose"
+          ],
+          "reason_basis": {
+            "M168.UNN.support": [
+              "M001",
+              "M001-R1",
+              "M167",
+              "M167-R1",
+              "M168",
+              "M168-R1",
+              "M168.UNN.support",
+              "M168.UNN.support-R1"
+            ],
+            "M176.UNN.oppose": [
+              "M001",
+              "M001-R1",
+              "M176",
+              "M176-R1",
+              "M176.UNN.oppose",
+              "M176.UNN.oppose-R1"
+            ]
+          }
+        },
+        "UNC": {
+          "presence": "Both",
+          "strength": null,
+          "status": "comparison_required",
+          "unfinished": [],
+          "support_ids": [
+            "M055.UNC.support",
+            "M070.UNC.support",
+            "M084.UNC.support",
+            "M118.UNC.support",
+            "M124.UNC.support",
+            "M135.UNC.support",
+            "M231.UNC.support",
+            "M239.UNC.support",
+            "M240.UNC.support",
+            "M248.UNC.support"
+          ],
+          "oppose_ids": [
+            "M026.UNC.oppose"
+          ],
+          "reason_basis": {
+            "M026.UNC.oppose": [
+              "M026",
+              "M026-R1",
+              "M026.UNC.oppose",
+              "M026.UNC.oppose-R1"
+            ],
+            "M055.UNC.support": [
+              "M001",
+              "M001-R1",
+              "M055",
+              "M055-R1",
+              "M055.UNC.support",
+              "M055.UNC.support-R1"
+            ],
+            "M070.UNC.support": [
+              "M001",
+              "M001-R1",
+              "M068",
+              "M068-R1",
+              "M070",
+              "M070-R1",
+              "M070.UNC.support",
+              "M070.UNC.support-R1"
+            ],
+            "M084.UNC.support": [
+              "M001",
+              "M001-R1",
+              "M077",
+              "M077-R1",
+              "M084",
+              "M084-R1",
+              "M084.UNC.support",
+              "M084.UNC.support-R1"
+            ],
+            "M118.UNC.support": [
+              "M001",
+              "M001-R1",
+              "M118",
+              "M118-R1",
+              "M118.UNC.support",
+              "M118.UNC.support-R1"
+            ],
+            "M124.UNC.support": [
+              "M001",
+              "M001-R1",
+              "M117",
+              "M117-R1",
+              "M124",
+              "M124-R1",
+              "M124.UNC.support",
+              "M124.UNC.support-R1"
+            ],
+            "M135.UNC.support": [
+              "M001",
+              "M001-R1",
+              "M135",
+              "M135-R1",
+              "M135.UNC.support",
+              "M135.UNC.support-R1"
+            ],
+            "M231.UNC.support": [
+              "M001",
+              "M001-R1",
+              "M231",
+              "M231-R1",
+              "M231.UNC.support",
+              "M231.UNC.support-R1"
+            ],
+            "M239.UNC.support": [
+              "M001",
+              "M001-R1",
+              "M239",
+              "M239-R1",
+              "M239.UNC.support",
+              "M239.UNC.support-R1"
+            ],
+            "M240.UNC.support": [
+              "M001",
+              "M001-R1",
+              "M240",
+              "M240-R1",
+              "M240.UNC.support",
+              "M240.UNC.support-R1"
+            ],
+            "M248.UNC.support": [
+              "M001",
+              "M001-R1",
+              "M239",
+              "M239-R1",
+              "M248",
+              "M248-R1",
+              "M248.UNC.support",
+              "M248.UNC.support-R1"
+            ]
+          }
+        },
+        "UNT": {
+          "presence": "Neither",
+          "strength": null,
+          "status": "current",
+          "unfinished": [],
+          "support_ids": [],
+          "oppose_ids": [],
+          "reason_basis": {}
+        },
+        "SEP": {
+          "presence": "Support",
+          "strength": null,
+          "status": "current",
+          "unfinished": [],
+          "support_ids": [
+            "M118.SEP.support",
+            "M135.SEP.support",
+            "M140.SEP.support",
+            "M173.SEP.support"
+          ],
+          "oppose_ids": [],
+          "reason_basis": {
+            "M118.SEP.support": [
+              "M001",
+              "M001-R1",
+              "M118",
+              "M118-R1",
+              "M118.SEP.support",
+              "M118.SEP.support-R1"
+            ],
+            "M135.SEP.support": [
+              "M001",
+              "M001-R1",
+              "M135",
+              "M135-R1",
+              "M135.SEP.support",
+              "M135.SEP.support-R1"
+            ],
+            "M140.SEP.support": [
+              "M001",
+              "M001-R1",
+              "M140",
+              "M140-R1",
+              "M140.SEP.support",
+              "M140.SEP.support-R1"
+            ],
+            "M173.SEP.support": [
+              "M001",
+              "M001-R1",
+              "M173",
+              "M173-R1",
+              "M173.SEP.support",
+              "M173.SEP.support-R1"
+            ]
+          }
+        },
+        "SES": {
+          "presence": "Both",
+          "strength": null,
+          "status": "comparison_required",
+          "unfinished": [],
+          "support_ids": [
+            "M074.SES.support",
+            "M173.SES.support"
+          ],
+          "oppose_ids": [
+            "M013.SES.oppose",
+            "M024.SES.oppose",
+            "M030.SES.oppose",
+            "M031.SES.oppose",
+            "M033.SES.oppose",
+            "M035.SES.oppose",
+            "M039.SES.oppose"
+          ],
+          "reason_basis": {
+            "M013.SES.oppose": [
+              "M013",
+              "M013-R1",
+              "M013.SES.oppose",
+              "M013.SES.oppose-R1"
+            ],
+            "M024.SES.oppose": [
+              "M013",
+              "M013-R1",
+              "M024",
+              "M024-R1",
+              "M024.SES.oppose",
+              "M024.SES.oppose-R1"
+            ],
+            "M030.SES.oppose": [
+              "M030",
+              "M030-R1",
+              "M030.SES.oppose",
+              "M030.SES.oppose-R1"
+            ],
+            "M031.SES.oppose": [
+              "M001",
+              "M001-R1",
+              "M031",
+              "M031-R1",
+              "M031.SES.oppose",
+              "M031.SES.oppose-R1"
+            ],
+            "M033.SES.oppose": [
+              "M001",
+              "M001-R1",
+              "M033",
+              "M033-R1",
+              "M033.SES.oppose",
+              "M033.SES.oppose-R1"
+            ],
+            "M035.SES.oppose": [
+              "M001",
+              "M001-R1",
+              "M035",
+              "M035-R1",
+              "M035.SES.oppose",
+              "M035.SES.oppose-R1"
+            ],
+            "M039.SES.oppose": [
+              "M013",
+              "M013-R1",
+              "M039",
+              "M039-R1",
+              "M039.SES.oppose",
+              "M039.SES.oppose-R1"
+            ],
+            "M074.SES.support": [
+              "M013",
+              "M013-R1",
+              "M074",
+              "M074-R1",
+              "M074.SES.support",
+              "M074.SES.support-R1"
+            ],
+            "M173.SES.support": [
+              "M001",
+              "M001-R1",
+              "M173",
+              "M173-R1",
+              "M173.SES.support",
+              "M173.SES.support-R1"
+            ]
+          }
+        },
+        "TR": {
+          "presence": "Neither",
+          "strength": null,
+          "status": "current",
+          "unfinished": [],
+          "support_ids": [],
+          "oppose_ids": [],
+          "reason_basis": {}
+        }
+      },
+      "completion": {
+        "answered": 54,
+        "pruned": 0,
+        "remaining": 0,
+        "total": 54,
+        "comparisons": 3,
+        "complete": false
+      }
+    },
+    "all_no": {
+      "visited": [
+        "M001",
+        "M013",
+        "M026",
+        "M030"
+      ],
+      "visited_count": 4,
+      "full_block_ids": [
+        "B-M001-explanation",
+        "B-M001-evidence",
+        "B-M001-challenge",
+        "B-M001-qualification",
+        "B-M013-explanation",
+        "B-M013-evidence",
+        "B-M013-challenge",
+        "B-M013-qualification",
+        "B-M026-explanation",
+        "B-M026-evidence",
+        "B-M026-challenge",
+        "B-M026-qualification",
+        "B-M030-explanation",
+        "B-M030-evidence",
+        "B-M030-challenge",
+        "B-M030-qualification"
+      ],
+      "full_context_ids": [
+        "P01"
+      ],
+      "status_counts": {
+        "answered": 4,
+        "pruned": 50,
+        "waiting": 0,
+        "stale": 0,
+        "eligible": 0
+      },
+      "results": {
+        "UNN": {
+          "presence": "Neither",
+          "strength": null,
+          "status": "current",
+          "unfinished": [],
+          "support_ids": [],
+          "oppose_ids": [],
+          "reason_basis": {}
+        },
+        "UNC": {
+          "presence": "Neither",
+          "strength": null,
+          "status": "current",
+          "unfinished": [],
+          "support_ids": [],
+          "oppose_ids": [],
+          "reason_basis": {}
+        },
+        "UNT": {
+          "presence": "Neither",
+          "strength": null,
+          "status": "current",
+          "unfinished": [],
+          "support_ids": [],
+          "oppose_ids": [],
+          "reason_basis": {}
+        },
+        "SEP": {
+          "presence": "Neither",
+          "strength": null,
+          "status": "current",
+          "unfinished": [],
+          "support_ids": [],
+          "oppose_ids": [],
+          "reason_basis": {}
+        },
+        "SES": {
+          "presence": "Neither",
+          "strength": null,
+          "status": "current",
+          "unfinished": [],
+          "support_ids": [],
+          "oppose_ids": [],
+          "reason_basis": {}
+        },
+        "TR": {
+          "presence": "Neither",
+          "strength": null,
+          "status": "current",
+          "unfinished": [],
+          "support_ids": [],
+          "oppose_ids": [],
+          "reason_basis": {}
+        }
+      },
+      "completion": {
+        "answered": 4,
+        "pruned": 50,
+        "remaining": 0,
+        "total": 54,
+        "comparisons": 0,
+        "complete": true
+      }
+    }
+  },
+  "one_active_decision": true,
+  "one_active_comparison": true,
+  "human_usability_benefit_tested": false
+}

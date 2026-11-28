@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "release": {
+    "review_id": "policy-stake-briefs-production-20261118",
+    "bill_id": "119_S_J_Res_88",
+    "source_sha256": "7128c688a71b308b646dafa43986682d092460c372ddbfd34c6b57f7e1adfc44",
+    "content_id": "content-d82aaf3e5597d5e8813f8be430edcf2750105b4203008d06f2fbf2f131376986",
+    "mapping_id": "mapping-d761c7b25e2af338b609b7079733bf0fe540a63b768183a6d051cb0f0cf3c663",
+    "procedure_id": "procedure-72b139688236bec41dbf8e3308c8494decac6d2d0624b158ca1284b218c5767f",
+    "rendered_id": "rendered-43d2f8f94f2bb08c105c827cd526fc34f035ada907c4024e92c1276b6e76436c"
+  },
+  "input_sha256": {
+    "decisions.json": "d761c7b25e2af338b609b7079733bf0fe540a63b768183a6d051cb0f0cf3c663",
+    "review_data.json": "acc40d78e0f0289c37965554b18cce4aaa4ef8b4c1f8cc38763d3dbdd3eced64",
+    "manifest.json": "3bc3a2241b7cbdbc8319736fb17419e5403bf0284962cd03aa4135465eb870bd",
+    "runtime/source.mjs": "edf5e86c2360608d55a1e01707f37519b1152da2796838a904af4727c133ec35",
+    "runtime/validators.mjs": "9883740ea6e818f1de9e9280d8ab2f341a104e1ed852bc93c976bed6a0ccea63",
+    "runtime/originals.mjs": "d27871627e97c8ece4064125e81ca35da2ee9e16c9db32b5fd1d43cac5cdbf3d",
+    "runtime/model.mjs": "02d988ae8fe276d6a25a36d3cd20119f5b8825e59bf946a75e00eb6f538cc7db",
+    "runtime/storage.mjs": "beef0642a2a5954c7221551a7bffa810ee238344dc32d4a9f4e517daedc31d80",
+    "runtime/firebase.mjs": "119420acbe4ba785764f51e3df333f3c65dcd183229a889392abee89daaa07c0",
+    "runtime/app.js": "efe9a94dc415e6a172d82d2adeae13f5913f5edf757433aaf8c12561acfeb61f",
+    "runtime/style.css": "a89352f24962eabef25043dd974bb83fb9f595c25ec86db98a23050589f37c3f",
+    "runtime/build.mjs": "dea48c0c7f5a6ad7e8351c34782f1f46852e7a15fae402c1941879d0330c0237",
+    "runtime/validate.mjs": "34e81ba662d938c51c28f9e191af0d6bc429eb10ff87e7d59554181673383bd9",
+    "PROCEDURE.md": "72b139688236bec41dbf8e3308c8494decac6d2d0624b158ca1284b218c5767f",
+    "review-copy.json": "097cd75488790a0ca651d293c762677393c8db4f14876184bb6cd2c0bc78811d",
+    "firebase-config.json": "e2c6afbaf3c5bc8ef01f073e1dfc30e67494eed4ba9f6011488750aea7accc65",
+    "package.json": "a1a86d02adca8acb7b7c766f145731da08e592afbca6f18792b55f59bc45ad6d",
+    "package-lock.json": "171ab5f3f23c2e993c2b23778b8af8790a49040ea30282765b494053d36ba7d0",
+    "firebase-bundle.js": "0d480b561c4c8b6d1d42f70d2a7190f0a29f1f3c2c96b85956a9021bd6036ccf"
+  },
+  "asset_sha256": {
+    "firebase-0d480b561c4c8b6d1d42f70d2a7190f0a29f1f3c2c96b85956a9021bd6036ccf.js": "0d480b561c4c8b6d1d42f70d2a7190f0a29f1f3c2c96b85956a9021bd6036ccf"
+  },
+  "html_sha256": {
+    "index.html": "dba298feb9848b529fdc279381533728dc433edb06d068b787b04e0fad0d0def",
+    "review.html": "dba298feb9848b529fdc279381533728dc433edb06d068b787b04e0fad0d0def"
+  },
+  "unanswered_wording": []
+}
